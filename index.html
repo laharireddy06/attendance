@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SmartAttend</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-900 text-white">
+
+  <!-- Navbar -->
+  <div class="flex justify-between p-4 bg-slate-800">
+    <h1 class="text-xl font-bold">SmartAttend</h1>
+
+    <button onclick="goToRegister()" 
+      class="bg-yellow-500 px-4 py-2 rounded">
+      Register Now
+    </button>
+  </div>
+
+  <!-- Alert -->
+  <div class="m-4 p-4 bg-yellow-600 rounded">
+    ⚠️ Face Not Registered
+  </div>
+
+  <!-- Cards -->
+  <div class="grid grid-cols-2 gap-4 p-4">
+
+    <div class="bg-slate-800 p-4 rounded">
+      <h2>Total Sessions</h2>
+      <p id="sessions">0</p>
+    </div>
+
+    <div class="bg-slate-800 p-4 rounded">
+      <h2>Present</h2>
+      <p id="present">0</p>
+    </div>
+
+    <div class="bg-slate-800 p-4 rounded">
+      <h2>Attendance %</h2>
+      <p id="avg">0%</p>
+    </div>
+
+    <div class="bg-slate-800 p-4 rounded">
+      <h2>Face Registered</h2>
+      <p id="face">No</p>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
